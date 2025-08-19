@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software Engineer building things that make a difference in people's lives.",
   summary:
-    "I am a dedicated [Software Engineering student](). My expertise in app and web development has been cultivated through extensive freelance work, where [I have successfully delivered a variety of projects for clients](). I am also committed to collaborative development, demonstrated by my [active participation in several open-source projects.]()\n\nIn mid-2025, I transitioned from a freelancer [to an entrepreneur by founding Qim Lab](), a company focused on providing professional software, system, and application development services. This venture represents the culmination of my technical skills and entrepreneurial drive.",
+    "I am a dedicated [Software Engineering student](). My expertise in app and web development has been cultivated through extensive freelance work, where [I have successfully delivered a variety of projects for clients](). I am also committed to collaborative development, demonstrated by my [active participation in several open-source projects.]()\n\nIn mid-2025, I transitioned from a freelancer [to an entrepreneur by founding Qim Lab](), a company focused on providing professional software, system, and application development services.",
   avatarUrl: "/me.webp",
   skills: [
     "Flutter",
@@ -63,7 +63,7 @@ export const DATA = {
       },
       email: {
         name: "Send Email",
-        url: "#",
+        url: "mailto:haqimhaslee26@gmail.com",
         icon: Icons.email,
 
         navbar: false,
@@ -80,7 +80,7 @@ export const DATA = {
       href: "https://qimlab.web.app",
       badges: [],
       location: "Selangor, Malaysia",
-      title: "Founder/Director @ Qim Lab",
+      title: "Founder/Manager @ Qim Lab",
       logoUrl: "/qim_lab.webp",
       start: "March 2025",
       end: "Now",
@@ -92,7 +92,7 @@ export const DATA = {
       href: "https://www.pengembaranomad.com.my",
       badges: [],
       location: "Selangor, Malaysia",
-      title: "Web Developer (Contrat)",
+      title: "Web Developer (Contract)",
       logoUrl: "/pengembara_nomad.webp",
       start: "July 2024",
       end: "August 2024",
@@ -262,37 +262,201 @@ export const DATA = {
     
   ],
   hackathons: [
-    
-    
     {
-      title: "Make School's Student App Competition 2017",
-      dates: "May 19th - 21st, 2017",
-      location: "International",
+      title: "Insight (Open project)",
+      dates: "August 21st, 2025 - Now (Ongoing)",
+      location: "Selangor Malaysia",
       description: "Improved PocketDoc and submitted to online competition",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
-      win: "Top 10 Finalist | Honourable Mention",
+        "#",
+      //win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Medium Article",
+          title: "Live Demo",
           icon: <Icons.globe className="h-4 w-4" />,
           href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/pocketdoc-react-native",
-        },
-        {
-          title: "YouTube",
-          icon: <Icons.youtube className="h-4 w-4" />,
-          href: "https://www.youtube.com/watch?v=XwFdn5Rmx68",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/dillionverma/pocketdoc-react-native",
         },
+      ],
+    },
+     {
+      title: "SELIA+",
+      dates: "July 1st, 2025 - August 30th, 2025",
+      location: "Selangor Malaysia",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "/selia_plus.webp",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+    {
+      title: "ADHTP Psychoanalysis using Gemini | Google's Solution Challange APAC",
+      dates: "May 19th - 21st, 2025",
+      location: "Asia Pacific",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "/solution_challenge.webp",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+     {
+      title: "Pengembara Nomad",
+      dates: "July 1st, 2025 - August 30th, 2024",
+      location: "Selangor, Malaysia",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "/pengembara_nomad.webp",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+     {
+      title: "Campus Postal Hub",
+      dates: "September, 2024 - Now (Ongoing)",
+      location: "Perak, Malaysia",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "/postal_hub.webp",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Google Play Store",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+    {
+      title: "STEMXplore",
+      dates: "January, 2024",
+      location: "Universiti Teknologi PETRONAS",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+    {
+      title: "FloodML | Engineering Team Project",
+      dates: "May - August, 2023",
+      location: "Universiti Teknologi PETRONAS",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        
+      ],
+    },
+    {
+      title: "UAssist",
+      dates: "2023",
+      location: "Universiti Teknologi PETRONAS",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+    {
+      title: "ULive",
+      dates: "2023",
+      location: "Universiti Teknologi PETRONAS",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+        {
+          title: "Live Demo",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
+        },
+      ],
+    },
+    {
+      title: "Inter V",
+      dates: "2017",
+      location: "Muar, Johor",
+      description: "Improved PocketDoc and submitted to online competition",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      //win: "Top 10 Finalist | Honourable Mention",
+      links: [
+       
       ],
     },
    
