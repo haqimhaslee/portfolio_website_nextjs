@@ -137,6 +137,14 @@ export const DATA = {
       start: "2020",
       end: "2021",
     },
+     {
+      school: "Maktab Rendah Sains MARA, Muar",
+      href: "https://muar.mrsm.edu.my/",
+      degree: "Secondary School",
+      logoUrl: "/mrsm.webp",
+      start: "2015",
+      end: "2019",
+    },
    
   ],
   projects: [
@@ -146,7 +154,7 @@ export const DATA = {
       dates: "Jan 2024 - Feb 2024",
       active: true,
       description:
-        "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
+        "Full-stack centralized warehouse management system for a postal hub. I developed this using the [Flutter](https://flutter.dev/) framework and [Google Cloud](https://cloud.google.com) technologies to ensure a smooth, secure, and scalable system. The project includes a 'super app' that offers extra services, demonstrating my ability to build modern, feature-rich applications that meet the latest industry standards.",
       technologies: [
         "Firebase",
         "Material Design 3",
@@ -157,19 +165,15 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Admin",
-          href: "https://lms.postalhub.my",
-          icon: <Icons.globe className="size-3" />,
+          type: "Web",
+          href: "https://www.postalhub.my",
+          icon: <Icons.globe className="size-4" />,
         },
-        {
-          type: "User",
-          href: "https://tracker.postalhub.my",
-          icon: <Icons.globe className="size-3" />,
-        },
+       
          {
           type: "Play Store",
-          href: "https://abc.xyz",
-          icon: <Icons.globe className="size-3" />,
+          href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
+          icon: <Icons.globe className="size-4" />,
         },
       ],
       image: "",
@@ -182,7 +186,7 @@ export const DATA = {
       dates: "June 2025 - August 2025",
       active: true,
       description:
-        "Designed, developed and sold animated UI components for developers.",
+        "A system that leverages on-device machine learning with [TensorFlow Lite](https://ai.google.dev/edge/litert) for face recognition. The system securely records student attendance as they enter and leave school, stored in a [Google Cloud](). It automatically notifies parents or guardians, enhancing student safety and streamlining administrative tasks.",
       technologies: [
         "Firebase",
         "Material Design 3",
@@ -195,14 +199,14 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://magicui.design",
-          icon: <Icons.globe className="size-3" />,
+          type: "Web",
+          href: "https://selia-plus.web.app/",
+          icon: <Icons.globe className="size-4" />,
         },
         {
           type: "Source",
-          href: "https://github.com/magicuidesign/magicui",
-          icon: <Icons.github className="size-3" />,
+          href: "https://github.com/haqimhaslee/SELIA-Plus",
+          icon: <Icons.github className="size-4" />,
         },
       ],
       image: "",
@@ -214,7 +218,7 @@ export const DATA = {
       dates: "April 2023 - March 2024",
       active: true,
       description:
-        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
+        "Developed for the [Google Solution Challenge APAC](https://vision.hack2skill.com/event/apacsolutionchallenge?utm_source=hack2skill&utm_medium=homepage), utilizes the [Gemini API](https://aistudio.google.com) for psychoanalysis tool to [ADHTP (Art Drawing-House Tree Person)](https://www.researchgate.net/publication/334258824_Development_Validity_and_Reliability_of_the_Art_Drawing_House-Tree-Person_AD-HTP_Module_among_the_Counselors_in_Malaysia) drawings to provide mental health insights. Also featuring AI Chatbot for mental health support and an integrated [DASS21 (Depression, Anxiety, and Stress Scales) test](https://ujianpsikologi.jpm.gov.my/ujian.ujianDass) to provide comprehensive analysis to respondents.",
       technologies: [
         "Firebase",
         "Material Design 3",
@@ -226,9 +230,14 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://automatic.chat",
-          icon: <Icons.globe className="size-3" />,
+          type: "Web",
+          href: "https://adhtp-general-analysis.web.app/",
+          icon: <Icons.globe className="size-4" />,
+        },
+         {
+          type: "Source",
+          href: "https://github.com/haqimhaslee/adhtp_general_analysis",
+          icon: <Icons.github className="size-4" />,
         },
       ],
       image: "",
@@ -241,7 +250,7 @@ export const DATA = {
       dates: "July 2024 - August 2024",
       active: true,
       description:
-        "Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.",
+        "Business website developed to unite traveler communities. The platform serves as a hub for travelers to share experiences and knowledge, with the goal of creating more knowledgeable and responsible explorers. I was responsible for the entire setup, including [domain](https://www.exabytes.my/) and [hosting services](https://www.wix.com/free/web-hosting), and integrated a blog/article feature to facilitate the sharing of high-quality travel content.",
       technologies: [
         "Hosting",
         "Web Development",
@@ -250,9 +259,9 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://llm.report",
-          icon: <Icons.globe className="size-3" />,
+          type: "Web",
+          href: "https://www.pengembaranomad.com.my/",
+          icon: <Icons.globe className="size-4" />,
         },
        
       ],
@@ -266,20 +275,16 @@ export const DATA = {
       title: "Insight (Open project)",
       dates: "August 21st, 2025 - Now (Ongoing)",
       location: "Selangor Malaysia",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developing a comprehensive, all-in-one mobile app for the Muslim community, consolidating key features into a single, user-friendly platform.",
       image:
         "#",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-        {
-          title: "Live Demo",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
+       
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/insight",
         },
       ],
     },
@@ -287,20 +292,26 @@ export const DATA = {
       title: "SELIA+",
       dates: "July 1st, 2025 - August 30th, 2025",
       location: "Selangor Malaysia",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed SELIA+, a face recognition system for SMKSAAS to improve student safety by logging student entry and exit.",
       image:
         "/selia_plus.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
+       
         {
-          title: "Live Demo",
+          title: "Parent Panel",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://selia-plus.web.app/",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/SELIA-Plus",
+        },
+         {
+          title: "Source (Production)",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "",
         },
       ],
     },
@@ -308,20 +319,20 @@ export const DATA = {
       title: "ADHTP Psychoanalysis using Gemini | Google's Solution Challange APAC",
       dates: "May 19th - 21st, 2025",
       location: "Asia Pacific",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed an AI-powered system using the Gemini API to perform psychoanalysis on ADHTP drawings, analyzing key psychological indicators.",
       image:
         "/solution_challenge.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Live Demo",
+          title: "Web",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://adhtp-general-analysis.web.app/",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/adhtp_general_analysis",
         },
       ],
     },
@@ -329,28 +340,24 @@ export const DATA = {
       title: "Pengembara Nomad",
       dates: "July 1st, 2025 - August 30th, 2024",
       location: "Selangor, Malaysia",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed a website that gathers a community of travelers to share global knowledge and experiences for the benefit of their country.",
       image:
         "/pengembara_nomad.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Live Demo",
+          title: "Website",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://www.pengembaranomad.com.my/",
         },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
+        
       ],
     },
      {
       title: "Campus Postal Hub",
       dates: "September, 2024 - Now (Ongoing)",
       location: "Perak, Malaysia",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed a centralized system (under Qim Lab) for campus postal services, including a warehouse management platform and a super app for users.",
       image:
         "/postal_hub.webp",
       //win: "Top 10 Finalist | Honourable Mention",
@@ -358,38 +365,39 @@ export const DATA = {
         {
           title: "Website",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://www.postalhub.my",
         },
         {
           title: "Google Play Store",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
         },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
+       
       ],
     },
     {
       title: "STEMXplore",
       dates: "January, 2024",
       location: "Universiti Teknologi PETRONAS",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "A CSR program exposing high school students to STEM with an AI chatbot powered by the Gemini API for subject learning.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+        "/stemxplore.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Live Demo",
+          title: "Web",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
+          href: "https://stemxplore-utp.web.app/",
+        },
+        {
+          title: "YouTube",
+          icon: <Icons.youtube className="h-4 w-4" />,
+          href: "https://www.youtube.com/@UTPSTEMXplore",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/stemxplore",
         },
       ],
     },
@@ -397,32 +405,32 @@ export const DATA = {
       title: "FloodML | Engineering Team Project",
       dates: "May - August, 2023",
       location: "Universiti Teknologi PETRONAS",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "A university project for a flood prediction system, utilizing TensorFlow and open weather data to forecast potential floods.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+        "/utp.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-        
+        {
+          title: "Web",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://etp-group1.web.app/",
+        },
       ],
     },
     {
       title: "UAssist",
       dates: "2023",
       location: "Universiti Teknologi PETRONAS",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed an AI chatbot powered by the Gemini API to be the central information hub for university staff and students.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+        "/utp.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-        {
-          title: "Live Demo",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
+        
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/uassist",
         },
       ],
     },
@@ -430,20 +438,20 @@ export const DATA = {
       title: "ULive",
       dates: "2023",
       location: "Universiti Teknologi PETRONAS",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed a super app that centralizes all university functions—from student profiles and courses to a help center—into a single platform.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+        "/utp.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Live Demo",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
-        {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
+          href: "https://github.com/haqimhaslee/utpinme",
+        },
+         {
+          title: "Figma",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://www.figma.com/proto/6J041Adg39t6FeDyQukwJx/App-Design-Example?node-id=50995-3235&starting-point-node-id=50995%3A3235",
         },
       ],
     },
@@ -451,9 +459,9 @@ export const DATA = {
       title: "Inter V",
       dates: "2017",
       location: "Muar, Johor",
-      description: "Improved PocketDoc and submitted to online competition",
+      description: "Developed an immersive VR learning application for science students, allowing them to safely conduct dangerous experiments in a simulated environment.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+        "/mrsm.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
        
