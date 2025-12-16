@@ -72,9 +72,9 @@ export const DATA = {
   },
 
   work: [
-   
-   
-  
+
+
+
     {
       company: "Qim Lab ",
       href: "https://qimlab.web.app",
@@ -137,7 +137,7 @@ export const DATA = {
       start: "2020",
       end: "2021",
     },
-     {
+    {
       school: "Maktab Rendah Sains MARA, Muar",
       href: "https://muar.mrsm.edu.my/",
       degree: "Secondary School",
@@ -145,13 +145,45 @@ export const DATA = {
       start: "2015",
       end: "2019",
     },
-   
+
   ],
   projects: [
     {
+      title: "MyMET",
+      href: "https://mymet.qimlab.my",
+      dates: "Aug 2025 - Now",
+      active: true,
+      description:
+      "[MyMET](https://mymet.qimlab.my) is a centralized hub for near real-time weather, space weather, and earthquake tracking. Available on the [Play Store](https://play.google.com/store/apps/details?id=com.qimlab.my_met&hl=en), it aggregates reliable data from [NASA](https://www.nasa.gov/), [USGS](https://www.usgs.gov/), [EMSC](https://www.emsc-csem.org/), [MET Malaysia](https://www.met.gov.my/), and [MET Norway](https://www.met.no/). This project aims to make vital environmental safety insights completely free and accessible to those who need them."
+        ,
+      technologies: [
+        "Firebase",
+        "Material Design 3",
+        "JavaScript",
+        "Flutter",
+        "Google Cloud Console",
+      ],
+      links: [
+        {
+          type: "Web",
+          href: "https://mymet.qimlab.my",
+          icon: <Icons.globe className="size-4" />,
+        },
+
+        {
+          type: "Play Store",
+          href: "https://play.google.com/store/apps/details?id=com.qimlab.my_met&hl=en",
+          icon: <Icons.globe className="size-4" />,
+        },
+      ],
+      image: "",
+      video:
+        "https://firebasestorage.googleapis.com/v0/b/haqim-haslee.appspot.com/o/portfolio_video_banner_loop%2Fmy_met_loop.mp4?alt=media&token=98a94e13-fc4a-4105-9349-3f0619ddef8c",
+    },
+    {
       title: "Postal Hub",
       href: "https://www.postalhub.my",
-      dates: "Jan 2024 - Feb 2024",
+      dates: "May 2023 - Now",
       active: true,
       description:
         "Full-stack centralized warehouse management system for a postal hub. I developed this using the [Flutter](https://flutter.dev/) framework and [Google Cloud](https://cloud.google.com) technologies to ensure a smooth, secure, and scalable system. The project includes a 'super app' that offers extra services, demonstrating my ability to build modern, feature-rich applications that meet the latest industry standards.",
@@ -169,8 +201,8 @@ export const DATA = {
           href: "https://www.postalhub.my",
           icon: <Icons.globe className="size-4" />,
         },
-       
-         {
+
+        {
           type: "Play Store",
           href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
           icon: <Icons.globe className="size-4" />,
@@ -195,7 +227,7 @@ export const DATA = {
         "TensorFlow",
         "Face Recognition API",
         "Google Cloud Console",
-        
+
       ],
       links: [
         {
@@ -234,7 +266,7 @@ export const DATA = {
           href: "https://adhtp-general-analysis.web.app/",
           icon: <Icons.globe className="size-4" />,
         },
-         {
+        {
           type: "Source",
           href: "https://github.com/haqimhaslee/adhtp_general_analysis",
           icon: <Icons.github className="size-4" />,
@@ -263,32 +295,37 @@ export const DATA = {
           href: "https://www.pengembaranomad.com.my/",
           icon: <Icons.globe className="size-4" />,
         },
-       
+
       ],
       image: "",
-      video: "https://cdn.llm.report/openai-demo.mp4",
+      video: "https://firebasestorage.googleapis.com/v0/b/haqim-haslee.appspot.com/o/portfolio_video_banner_loop%2Fpengembara_nomad_loop.mp4?alt=media&token=fbc57633-e2c4-4059-9976-d2aa48cae067",
     },
-    
+
   ],
   hackathons: [
     {
-      title: "Insight (Open project)",
+      title: "MyMET",
       dates: "August 21st, 2025 - Now (Ongoing)",
-      location: "Selangor Malaysia",
-      description: "Developing a comprehensive, all-in-one mobile app for the Muslim community, consolidating key features into a single, user-friendly platform.",
+      location: "Malaysia",
+      description: "A centralized hub for near real-time weather, space weather, and earthquake tracking. This project aims to make vital environmental safety insights completely free and accessible to those who need them.",
       image:
-        "#",
+        "/my_met.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-       
+
         {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/insight",
+          title: "Download (Play Store)",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://play.google.com/store/apps/details?id=com.qimlab.my_met",
+        },
+        {
+          title: "More Info",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://mymet.qimlab.my",
         },
       ],
     },
-     {
+    {
       title: "SELIA+",
       dates: "July 1st, 2025 - August 30th, 2025",
       location: "Selangor Malaysia",
@@ -297,7 +334,7 @@ export const DATA = {
         "/selia_plus.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-       
+
         {
           title: "Parent Panel",
           icon: <Icons.globe className="h-4 w-4" />,
@@ -308,7 +345,7 @@ export const DATA = {
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/haqimhaslee/SELIA-Plus",
         },
-         {
+        {
           title: "Source (Production)",
           icon: <Icons.googleDrive className="h-4 w-4" />,
           href: "",
@@ -336,7 +373,7 @@ export const DATA = {
         },
       ],
     },
-     {
+    {
       title: "Pengembara Nomad",
       dates: "July 1st, 2025 - August 30th, 2024",
       location: "Selangor, Malaysia",
@@ -350,12 +387,12 @@ export const DATA = {
           icon: <Icons.globe className="h-4 w-4" />,
           href: "https://www.pengembaranomad.com.my/",
         },
-        
+
       ],
     },
-     {
+    {
       title: "Campus Postal Hub",
-      dates: "September, 2024 - Now (Ongoing)",
+      dates: "May, 2023 - Now (Ongoing)",
       location: "Perak, Malaysia",
       description: "Developed a centralized system (under Qim Lab) for campus postal services, including a warehouse management platform and a super app for users.",
       image:
@@ -372,7 +409,7 @@ export const DATA = {
           icon: <Icons.globe className="h-4 w-4" />,
           href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
         },
-       
+
       ],
     },
     {
@@ -426,7 +463,7 @@ export const DATA = {
         "/utp.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-        
+
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
@@ -448,7 +485,7 @@ export const DATA = {
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/haqimhaslee/utpinme",
         },
-         {
+        {
           title: "Figma",
           icon: <Icons.globe className="h-4 w-4" />,
           href: "https://www.figma.com/proto/6J041Adg39t6FeDyQukwJx/App-Design-Example?node-id=50995-3235&starting-point-node-id=50995%3A3235",
@@ -464,10 +501,10 @@ export const DATA = {
         "/mrsm.webp",
       //win: "Top 10 Finalist | Honourable Mention",
       links: [
-       
+
       ],
     },
-   
-   
+
+
   ],
 } as const;
