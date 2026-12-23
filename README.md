@@ -66,6 +66,7 @@ No environment variables are required by default.
 - [`next.config.mjs`](./next.config.mjs) — Initializes `initOpenNextCloudflareForDev()` alongside `withContentCollections`
 - [`public/_headers`](./public/_headers) — Security headers for static assets served by Cloudflare
 - [`pnpm-workspace.yaml`](./pnpm-workspace.yaml) — Allows required build scripts (`esbuild`, `sharp`, `unrs-resolver`, `workerd`)
+- [`.node-version`](./.node-version) — Pins the build-time Node.js version (`22`) for Cloudflare Workers Builds
 
 ## Customization
 
@@ -95,8 +96,7 @@ git push origin main
 3. Configure the build settings:
    - **Build command:** `pnpm cf:build`
    - **Deploy command:** `npx wrangler deploy`
-   - **Environment variables:**
-     - `NODE_VERSION` = `20` (or `22`)
+   - Node.js `22` is picked up automatically from [`.node-version`](./.node-version) (you can override it with a `NODE_VERSION` build variable if needed).
 4. Click **Save and Deploy**. Every push to `main` will automatically build and deploy.
 
 ### Option B: Deploy from your terminal
