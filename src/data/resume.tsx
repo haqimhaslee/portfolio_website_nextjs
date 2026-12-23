@@ -1,69 +1,79 @@
 import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
+import { ReactLight } from "@/components/ui/svgs/reactLight";
+import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
+import { Typescript } from "@/components/ui/svgs/typescript";
+import { Nodejs } from "@/components/ui/svgs/nodejs";
+import { Python } from "@/components/ui/svgs/python";
+import { Golang } from "@/components/ui/svgs/golang";
+import { Postgresql } from "@/components/ui/svgs/postgresql";
+import { Docker } from "@/components/ui/svgs/docker";
+import { Kubernetes } from "@/components/ui/svgs/kubernetes";
+import { Java } from "@/components/ui/svgs/java";
+import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
-  name: "Haqim Haslee",
-  initials: "HH",
-  url: "https://haqimhaslee.my",
+  name: "Dillion Verma",
+  initials: "DV",
+  url: "https://dillion.io",
   location: "San Francisco, CA",
   locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
-    "Software Engineer building things that make a difference in people's lives.",
+    "Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.",
   summary:
-    "I am a dedicated [Software Engineering student](). My expertise in app and web development has been cultivated through extensive freelance work, where [I have successfully delivered a variety of projects for clients](). I am also committed to collaborative development, demonstrated by my [active participation in several open-source projects.]()\n\nIn mid-2025, I transitioned from a freelancer [to an entrepreneur by founding Qim Lab](), a company focused on providing professional software, system, and application development services.",
-  avatarUrl: "/me.webp",
+    "At the end of 2022, I quit my job as a software engineer to go fulltime into building and scaling my own SaaS businesses. In the past, [I pursued a double degree in computer science and business](/#education), [interned at big tech companies in Silicon Valley](https://www.youtube.com/watch?v=d-LJ2e5qKdE), and [competed in over 21 hackathons for fun](/#hackathons). I also had the pleasure of being a part of the first ever in-person cohort of buildspace called [buildspace sf1](https://buildspace.so/sf1).",
+  avatarUrl: "/me.png",
   skills: [
-    "Flutter",
-    "Dart",
-    "React",
-    "Next.js",
-    "Typescript",
-    "Node.js",
-    "Python",
-    "Java",
-    "C++",
-    "Google Cloud Console",
-    "Gemini",
-    "Firebase",
+    { name: "React", icon: ReactLight },
+    { name: "Next.js", icon: NextjsIconDark },
+    { name: "Typescript", icon: Typescript },
+    { name: "Node.js", icon: Nodejs },
+    { name: "Python", icon: Python },
+    { name: "Go", icon: Golang },
+    { name: "Postgres", icon: Postgresql },
+    { name: "Docker", icon: Docker },
+    { name: "Kubernetes", icon: Kubernetes },
+    { name: "Java", icon: Java },
+    { name: "C++", icon: Csharp },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "haqimhaslee26@gmail.com",
-    tel: "+60107114177",
+    email: "hello@example.com",
+    tel: "+123456789",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/haqimhaslee",
+        url: "https://dub.sh/dillion-github",
         icon: Icons.github,
-
         navbar: true,
       },
+
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/haqim-haslee/",
+        url: "https://dub.sh/dillion-linkedin",
         icon: Icons.linkedin,
 
         navbar: true,
       },
       X: {
         name: "X",
-        url: "https://x.com/haqim_haslee",
+        url: "https://dub.sh/dillion-twitter",
         icon: Icons.x,
 
         navbar: true,
       },
       Youtube: {
         name: "Youtube",
-        url: "https://www.youtube.com/@haqimhaslee",
+        url: "https://dub.sh/dillion-youtube",
         icon: Icons.youtube,
         navbar: true,
       },
       email: {
         name: "Send Email",
-        url: "mailto:haqimhaslee26@gmail.com",
+        url: "#",
         icon: Icons.email,
 
         navbar: false,
@@ -72,140 +82,136 @@ export const DATA = {
   },
 
   work: [
-
-
-
     {
-      company: "Qim Lab ",
-      href: "https://qimlab.web.app",
+      company: "Atomic Finance",
+      href: "https://atomic.finance",
       badges: [],
-      location: "Selangor, Malaysia",
-      title: "Founder/Manager @ Qim Lab",
-      logoUrl: "/qim_lab.webp",
-      start: "March 2025",
-      end: "Now",
+      location: "Remote",
+      title: "Bitcoin Protocol Engineer",
+      logoUrl: "/atomic.png",
+      start: "May 2021",
+      end: "Oct 2022",
       description:
-        "Founded and managed Qim Lab, a company offering software and system development, managed development services, and technical training. My responsibilities encompassed all aspects of the business, including development, project management, and strategic planning.",
+        "Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.",
     },
     {
-      company: "Pengembara Nomad",
-      href: "https://www.pengembaranomad.com.my",
+      company: "Shopify",
       badges: [],
-      location: "Selangor, Malaysia",
-      title: "Web Developer (Contract)",
-      logoUrl: "/pengembara_nomad.webp",
-      start: "July 2024",
-      end: "August 2024",
+      href: "https://shopify.com",
+      location: "Remote",
+      title: "Software Engineer",
+      logoUrl: "/shopify.svg",
+      start: "January 2021",
+      end: "April 2021",
       description:
-        "Developed website for Pengembara Nomad, a startup focused on travel. My role involved the full-stack development of their official website, from initial web design to managing hosting, domain, and cloud services. The project was a success, culminating in the site's high ranking at the Malaysia Website Award (MWA) 2024, where its elegant UI and robust blogging capabilities surpassed the online presence of established organizations like Permodalan Nasional Berhad (PNB).",
+        "Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.",
     },
     {
-      company: "Campus Postal Hub",
-      href: "https://www.postalhub.my",
+      company: "Nvidia",
+      href: "https://nvidia.com/",
       badges: [],
-      location: "Perak, Malaysia",
-      title: "Full Stack Developer (Contract)",
-      logoUrl: "/postal_hub.webp",
-      start: "October 2024",
-      end: "March 2025",
+      location: "Santa Clara, CA",
+      title: "Software Engineer",
+      logoUrl: "/nvidia.png",
+      start: "January 2020",
+      end: "April 2020",
       description:
-        "Full Stack Developer for Campus Postal Hub and I was responsible for the end-to-end development of their web and mobile applications. My key accomplishment was a complete system overhaul that resulted in a 145% performance improvement over the previous system. I also successfully developed and published the company's official mobile app on Google Play. My work involved leveraging the Flutter framework for cross-platform development, utilizing Firestore for real-time data management, and integrating the Gemini AI to create an AI-powered help center.",
+        "Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.",
+    },
+    {
+      company: "Splunk",
+      href: "https://splunk.com",
+      badges: [],
+      location: "San Jose, CA",
+      title: "Software Engineer",
+      logoUrl: "/splunk.svg",
+      start: "January 2019",
+      end: "April 2019",
+      description:
+        "Co-developed a prototype iOS app with another intern in Swift for the new Splunk Phantom security orchestration product (later publicly demoed and launched at .conf annual conference in Las Vegas). Implemented a realtime service for the iOS app in Django (Python) and C++; serialized data using protobufs transmitted over gRPC resulting in an approximate 500% increase in data throughput.",
+    },
+    {
+      company: "Lime",
+      href: "https://li.me/",
+      badges: [],
+      location: "San Francisco, CA",
+      title: "Software Engineer",
+      logoUrl: "/lime.svg",
+      start: "January 2018",
+      end: "April 2018",
+      description:
+        "Proposed and implemented an internal ruby API for sending/receiving commands to scooters over LTE networks. Developed a fully automated bike firmware update system to handle asynchronous firmware updates of over 100,000+ scooters worldwide, and provide progress reports in real-time using React, Ruby on Rails, PostgreSQL and AWS EC2 saving hundreds of developer hours.",
+    },
+    {
+      company: "Mitre Media",
+      href: "https://mitremedia.com/",
+      badges: [],
+      location: "Toronto, ON",
+      title: "Software Engineer",
+      logoUrl: "/mitremedia.png",
+      start: "May 2017",
+      end: "August 2017",
+      description:
+        "Designed and implemented a robust password encryption and browser cookie storage system in Ruby on Rails. Leveraged the Yahoo finance API to develop the dividend.com equity screener",
     },
   ],
   education: [
     {
-      school: "Universiti Tenaga Nasional (UNITEN)",
-      href: "https://www.uniten.edu.my/",
-      degree: "Bachelor's Degree of Software Engineering",
-      logoUrl: "/uniten.webp",
-      start: "2025",
-      end: "Now",
-    },
-    {
-      school: "Universiti Teknologi PETRONAS (UTP)",
-      href: "https://www.utp.edu.my/",
-      degree: "Bachelor's Degree of Computer Engineering",
-      logoUrl: "/utp.webp",
-      start: "2021",
+      school: "Buildspace",
+      href: "https://buildspace.so",
+      degree: "s3, s4, sf1, s5",
+      logoUrl: "/buildspace.jpg",
+      start: "2023",
       end: "2024",
     },
     {
-      school: "Universiti Teknologi PETRONAS (UTP)",
-      href: "https://www.utp.edu.my/",
-      degree: "Foundation",
-      logoUrl: "/utp.webp",
-      start: "2020",
+      school: "University of Waterloo",
+      href: "https://uwaterloo.ca",
+      degree: "Bachelor's Degree of Computer Science (BCS)",
+      logoUrl: "/waterloo.png",
+      start: "2016",
       end: "2021",
     },
     {
-      school: "Maktab Rendah Sains MARA, Muar",
-      href: "https://muar.mrsm.edu.my/",
-      degree: "Secondary School",
-      logoUrl: "/mrsm.webp",
-      start: "2015",
-      end: "2019",
+      school: "Wilfrid Laurier University",
+      href: "https://wlu.ca",
+      degree: "Bachelor's Degree of Business Administration (BBA)",
+      logoUrl: "/laurier.png",
+      start: "2016",
+      end: "2021",
     },
-
+    {
+      school: "International Baccalaureate",
+      href: "https://ibo.org",
+      degree: "IB Diploma",
+      logoUrl: "/ib.png",
+      start: "2012",
+      end: "2016",
+    },
   ],
   projects: [
     {
-      title: "MyMET",
-      href: "https://mymet.qimlab.my",
-      dates: "Aug 2025 - Now",
+      title: "Chat Collect",
+      href: "https://chatcollect.com",
+      dates: "Jan 2024 - Feb 2024",
       active: true,
       description:
-      "[MyMET](https://mymet.qimlab.my) is a centralized hub for near real-time weather, space weather, and earthquake tracking. Available on the [Play Store](https://play.google.com/store/apps/details?id=com.qimlab.my_met&hl=en), it aggregates reliable data from [NASA](https://www.nasa.gov/), [USGS](https://www.usgs.gov/), [EMSC](https://www.emsc-csem.org/), [MET Malaysia](https://www.met.gov.my/), and [MET Norway](https://www.met.no/). This project aims to make vital environmental safety insights completely free and accessible to those who need them."
-        ,
+        "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
       technologies: [
-        "Firebase",
-        "Material Design 3",
-        "JavaScript",
-        "Flutter",
-        "Google Cloud Console",
+        "Next.js",
+        "Typescript",
+        "PostgreSQL",
+        "Prisma",
+        "TailwindCSS",
+        "Stripe",
+        "Shadcn UI",
+        "Magic UI",
       ],
       links: [
         {
-          type: "Web",
-          href: "https://mymet.qimlab.my",
-          icon: <Icons.globe className="size-4" />,
-        },
-
-        {
-          type: "Play Store",
-          href: "https://play.google.com/store/apps/details?id=com.qimlab.my_met&hl=en",
-          icon: <Icons.globe className="size-4" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://firebasestorage.googleapis.com/v0/b/haqim-haslee.appspot.com/o/portfolio_video_banner_loop%2Fmy_met_loop.mp4?alt=media&token=98a94e13-fc4a-4105-9349-3f0619ddef8c",
-    },
-    {
-      title: "Postal Hub",
-      href: "https://www.postalhub.my",
-      dates: "May 2023 - Now",
-      active: true,
-      description:
-        "Full-stack centralized warehouse management system for a postal hub. I developed this using the [Flutter](https://flutter.dev/) framework and [Google Cloud](https://cloud.google.com) technologies to ensure a smooth, secure, and scalable system. The project includes a 'super app' that offers extra services, demonstrating my ability to build modern, feature-rich applications that meet the latest industry standards.",
-      technologies: [
-        "Firebase",
-        "Material Design 3",
-        "JavaScript",
-        "Flutter",
-        "Gemini",
-        "Google Cloud Console",
-      ],
-      links: [
-        {
-          type: "Web",
-          href: "https://www.postalhub.my",
-          icon: <Icons.globe className="size-4" />,
-        },
-
-        {
-          type: "Play Store",
-          href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
-          icon: <Icons.globe className="size-4" />,
+          type: "Website",
+          href: "https://chatcollect.com",
+          icon: <Icons.globe className="size-3" />,
         },
       ],
       image: "",
@@ -213,298 +219,483 @@ export const DATA = {
         "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
     },
     {
-      title: "SELIA+",
+      title: "Magic UI",
       href: "https://magicui.design",
-      dates: "June 2025 - August 2025",
+      dates: "June 2023 - Present",
       active: true,
       description:
-        "A system that leverages on-device machine learning with [TensorFlow Lite](https://ai.google.dev/edge/litert) for face recognition. The system securely records student attendance as they enter and leave school, stored in a [Google Cloud](). It automatically notifies parents or guardians, enhancing student safety and streamlining administrative tasks.",
+        "Designed, developed and sold animated UI components for developers.",
       technologies: [
-        "Firebase",
-        "Material Design 3",
-        "JavaScript",
-        "Flutter",
-        "TensorFlow",
-        "Face Recognition API",
-        "Google Cloud Console",
-
+        "Next.js",
+        "Typescript",
+        "PostgreSQL",
+        "Prisma",
+        "TailwindCSS",
+        "Stripe",
+        "Shadcn UI",
+        "Magic UI",
       ],
       links: [
         {
-          type: "Web",
-          href: "https://selia-plus.web.app/",
-          icon: <Icons.globe className="size-4" />,
+          type: "Website",
+          href: "https://magicui.design",
+          icon: <Icons.globe className="size-3" />,
         },
         {
           type: "Source",
-          href: "https://github.com/haqimhaslee/SELIA-Plus",
-          icon: <Icons.github className="size-4" />,
+          href: "https://github.com/magicuidesign/magicui",
+          icon: <Icons.github className="size-3" />,
         },
       ],
       image: "",
       video: "https://cdn.magicui.design/bento-grid.mp4",
     },
     {
-      title: "ADHTP Gemini Psychoanalysis",
+      title: "llm.report",
+      href: "https://llm.report",
+      dates: "April 2023 - September 2023",
+      active: true,
+      description:
+        "Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.",
+      technologies: [
+        "Next.js",
+        "Typescript",
+        "PostgreSQL",
+        "Prisma",
+        "TailwindCSS",
+        "Shadcn UI",
+        "Magic UI",
+        "Stripe",
+        "Cloudflare Workers",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://llm.report",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/dillionverma/llm.report",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "https://cdn.llm.report/openai-demo.mp4",
+    },
+    {
+      title: "Automatic Chat",
       href: "https://automatic.chat",
       dates: "April 2023 - March 2024",
       active: true,
       description:
-        "Developed for the [Google Solution Challenge APAC](https://vision.hack2skill.com/event/apacsolutionchallenge?utm_source=hack2skill&utm_medium=homepage), utilizes the [Gemini API](https://aistudio.google.com) for psychoanalysis tool to [ADHTP (Art Drawing-House Tree Person)](https://www.researchgate.net/publication/334258824_Development_Validity_and_Reliability_of_the_Art_Drawing_House-Tree-Person_AD-HTP_Module_among_the_Counselors_in_Malaysia) drawings to provide mental health insights. Also featuring AI Chatbot for mental health support and an integrated [DASS21 (Depression, Anxiety, and Stress Scales) test](https://ujianpsikologi.jpm.gov.my/ujian.ujianDass) to provide comprehensive analysis to respondents.",
+        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
       technologies: [
-        "Firebase",
-        "Material Design 3",
-        "JavaScript",
-        "Flutter",
-        "Gemini",
-        "Face Recognition API",
-        "Google Cloud Console",
+        "Next.js",
+        "Typescript",
+        "PostgreSQL",
+        "Prisma",
+        "TailwindCSS",
+        "Shadcn UI",
+        "Magic UI",
+        "Stripe",
+        "Cloudflare Workers",
       ],
       links: [
         {
-          type: "Web",
-          href: "https://adhtp-general-analysis.web.app/",
-          icon: <Icons.globe className="size-4" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/haqimhaslee/adhtp_general_analysis",
-          icon: <Icons.github className="size-4" />,
+          type: "Website",
+          href: "https://automatic.chat",
+          icon: <Icons.globe className="size-3" />,
         },
       ],
       image: "",
       video:
         "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
     },
-    {
-      title: "Pengembara Nomad",
-      href: "https://llm.report",
-      dates: "July 2024 - August 2024",
-      active: true,
-      description:
-        "Business website developed to unite traveler communities. The platform serves as a hub for travelers to share experiences and knowledge, with the goal of creating more knowledgeable and responsible explorers. I was responsible for the entire setup, including [domain](https://www.exabytes.my/) and [hosting services](https://www.wix.com/free/web-hosting), and integrated a blog/article feature to facilitate the sharing of high-quality travel content.",
-      technologies: [
-        "Hosting",
-        "Web Development",
-        "CMS",
-        "Cloud Services",
-      ],
-      links: [
-        {
-          type: "Web",
-          href: "https://www.pengembaranomad.com.my/",
-          icon: <Icons.globe className="size-4" />,
-        },
-
-      ],
-      image: "",
-      video: "https://firebasestorage.googleapis.com/v0/b/haqim-haslee.appspot.com/o/portfolio_video_banner_loop%2Fpengembara_nomad_loop.mp4?alt=media&token=fbc57633-e2c4-4059-9976-d2aa48cae067",
-    },
-
   ],
   hackathons: [
     {
-      title: "MyMET",
-      dates: "August 21st, 2025 - Now (Ongoing)",
-      location: "Malaysia",
-      description: "A centralized hub for near real-time weather, space weather, and earthquake tracking. This project aims to make vital environmental safety insights completely free and accessible to those who need them.",
+      title: "Hack Western 5",
+      dates: "November 23rd - 25th, 2018",
+      location: "London, Ontario",
+      description:
+        "Developed a mobile application which delivered bedtime stories to children using augmented reality.",
       image:
-        "/my_met.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-western.png",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
+      links: [],
+    },
+    {
+      title: "Hack The North",
+      dates: "September 14th - 16th, 2018",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed a mobile application which delivers university campus wide events in real time to all students.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
+      links: [],
+    },
+    {
+      title: "FirstNet Public Safety Hackathon",
+      dates: "March 23rd - 24th, 2018",
+      location: "San Francisco, California",
+      description:
+        "Developed a mobile application which communcicates a victims medical data from inside an ambulance to doctors at hospital.",
+      icon: "public",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/firstnet.png",
+      links: [],
+    },
+    {
+      title: "DeveloperWeek Hackathon",
+      dates: "February 3rd - 4th, 2018",
+      location: "San Francisco, California",
+      description:
+        "Developed a web application which aggregates social media data regarding cryptocurrencies and predicts future prices.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/developer-week.jpg",
       links: [
-
         {
-          title: "Download (Play Store)",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://play.google.com/store/apps/details?id=com.qimlab.my_met",
-        },
-        {
-          title: "More Info",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://mymet.qimlab.my",
+          title: "Github",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/cryptotrends/cryptotrends",
         },
       ],
     },
     {
-      title: "SELIA+",
-      dates: "July 1st, 2025 - August 30th, 2025",
-      location: "Selangor Malaysia",
-      description: "Developed SELIA+, a face recognition system for SMKSAAS to improve student safety by logging student entry and exit.",
+      title: "HackDavis",
+      dates: "January 20th - 21st, 2018",
+      location: "Davis, California",
+      description:
+        "Developed a mobile application which allocates a daily carbon emission allowance to users to move towards a sustainable environment.",
       image:
-        "/selia_plus.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-davis.png",
+      win: "Best Data Hack",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2018/white.svg",
       links: [
-
         {
-          title: "Parent Panel",
+          title: "Devpost",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://selia-plus.web.app/",
+          href: "https://devpost.com/software/my6footprint",
+        },
+        {
+          title: "ML",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Wallet6/my6footprint-machine-learning",
+        },
+        {
+          title: "iOS",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Wallet6/CarbonWallet",
+        },
+        {
+          title: "Server",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Wallet6/wallet6-server",
+        },
+      ],
+    },
+    {
+      title: "ETH Waterloo",
+      dates: "October 13th - 15th, 2017",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed a blockchain application for doctors and pharmacists to perform trustless transactions and prevent overdosage in patients.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/eth-waterloo.png",
+      links: [
+        {
+          title: "Organization",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/ethdocnet",
+        },
+      ],
+    },
+    {
+      title: "Hack The North",
+      dates: "September 15th - 17th, 2017",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed a virtual reality application allowing users to see themselves in third person.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
+      links: [
+        {
+          title: "Streamer Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/justinmichaud/htn2017",
+        },
+        {
+          title: "Client Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/RTSPClient",
+        },
+      ],
+    },
+    {
+      title: "Hack The 6ix",
+      dates: "August 26th - 27th, 2017",
+      location: "Toronto, Ontario",
+      description:
+        "Developed an open platform for people shipping items to same place to combine shipping costs and save money.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-6ix.jpg",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/ShareShip/ShareShip",
+        },
+        {
+          title: "Site",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://share-ship.herokuapp.com/",
+        },
+      ],
+    },
+    {
+      title: "Stupid Hack Toronto",
+      dates: "July 23rd, 2017",
+      location: "Toronto, Ontario",
+      description:
+        "Developed a chrome extension which tracks which facebook profiles you have visited and immediately texts your girlfriend if you visited another girls page.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/stupid-hackathon.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/nsagirlfriend/nsagirlfriend",
+        },
+      ],
+    },
+    {
+      title: "Global AI Hackathon - Toronto",
+      dates: "June 23rd - 25th, 2017",
+      location: "Toronto, Ontario",
+      description:
+        "Developed a python library which can be imported to any python game and change difficulty of the game based on real time emotion of player. Uses OpenCV and webcam for facial recognition, and a custom Machine Learning Model trained on a [Kaggle Emotion Dataset](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/leaderboard) using [Tensorflow](https://www.tensorflow.org/Tensorflow) and [Keras](https://keras.io/). This project recieved 1st place prize at the Global AI Hackathon - Toronto and was also invited to demo at [NextAI Canada](https://www.nextcanada.com/next-ai).",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/global-ai-hackathon.jpg",
+      win: "1st Place Winner",
+      links: [
+        {
+          title: "Article",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://syncedreview.com/2017/06/26/global-ai-hackathon-in-toronto/",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/SELIA-Plus",
-        },
-        {
-          title: "Source (Production)",
-          icon: <Icons.googleDrive className="h-4 w-4" />,
-          href: "",
+          href: "https://github.com/TinySamosas/",
         },
       ],
     },
     {
-      title: "ADHTP Psychoanalysis using Gemini | Google's Solution Challange APAC",
-      dates: "May 19th - 21st, 2025",
-      location: "Asia Pacific",
-      description: "Developed an AI-powered system using the Gemini API to perform psychoanalysis on ADHTP drawings, analyzing key psychological indicators.",
+      title: "McGill AI for Social Innovation Hackathon",
+      dates: "June 17th - 18th, 2017",
+      location: "Montreal, Quebec",
+      description:
+        "Developed realtime facial microexpression analyzer using AI",
       image:
-        "/solution_challenge.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/ai-for-social-good.jpg",
+      links: [],
+    },
+    {
+      title: "Open Source Circular Economy Days Hackathon",
+      dates: "June 10th, 2017",
+      location: "Toronto, Ontario",
+      description:
+        "Developed a custom admin interface for food waste startup <a href='http://genecis.co/'>Genecis</a> to manage their data and provide analytics.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/open-source-circular-economy-days.jpg",
+      win: "1st Place Winner",
       links: [
-        {
-          title: "Web",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://adhtp-general-analysis.web.app/",
-        },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/adhtp_general_analysis",
+          href: "https://github.com/dillionverma/genecis",
         },
       ],
     },
     {
-      title: "Pengembara Nomad",
-      dates: "July 1st, 2025 - August 30th, 2024",
-      location: "Selangor, Malaysia",
-      description: "Developed a website that gathers a community of travelers to share global knowledge and experiences for the benefit of their country.",
+      title: "Make School's Student App Competition 2017",
+      dates: "May 19th - 21st, 2017",
+      location: "International",
+      description: "Improved PocketDoc and submitted to online competition",
       image:
-        "/pengembara_nomad.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
+      win: "Top 10 Finalist | Honourable Mention",
       links: [
         {
-          title: "Website",
+          title: "Medium Article",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://www.pengembaranomad.com.my/",
-        },
-
-      ],
-    },
-    {
-      title: "Campus Postal Hub",
-      dates: "May, 2023 - Now (Ongoing)",
-      location: "Perak, Malaysia",
-      description: "Developed a centralized system (under Qim Lab) for campus postal services, including a warehouse management platform and a super app for users.",
-      image:
-        "/postal_hub.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
-      links: [
-        {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://www.postalhub.my",
+          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
         },
         {
-          title: "Google Play Store",
+          title: "Devpost",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://play.google.com/store/apps/details?id=com.postalhub.tracker&hl=en",
-        },
-
-      ],
-    },
-    {
-      title: "STEMXplore",
-      dates: "January, 2024",
-      location: "Universiti Teknologi PETRONAS",
-      description: "A CSR program exposing high school students to STEM with an AI chatbot powered by the Gemini API for subject learning.",
-      image:
-        "/stemxplore.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
-      links: [
-        {
-          title: "Web",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://stemxplore-utp.web.app/",
+          href: "https://devpost.com/software/pocketdoc-react-native",
         },
         {
           title: "YouTube",
           icon: <Icons.youtube className="h-4 w-4" />,
-          href: "https://www.youtube.com/@UTPSTEMXplore",
+          href: "https://www.youtube.com/watch?v=XwFdn5Rmx68",
         },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/stemxplore",
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
         },
       ],
     },
     {
-      title: "FloodML | Engineering Team Project",
-      dates: "May - August, 2023",
-      location: "Universiti Teknologi PETRONAS",
-      description: "A university project for a flood prediction system, utilizing TensorFlow and open weather data to forecast potential floods.",
+      title: "HackMining",
+      dates: "May 12th - 14th, 2017",
+      location: "Toronto, Ontario",
+      description: "Developed neural network to optimize a mining process",
       image:
-        "/utp.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-mining.png",
+      links: [],
+    },
+    {
+      title: "Waterloo Equithon",
+      dates: "May 5th - 7th, 2017",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed Pocketdoc, an app in which you take a picture of a physical wound, and the app returns common solutions or cures to the injuries or diseases.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/waterloo-equithon.png",
       links: [
         {
-          title: "Web",
+          title: "Devpost",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://etp-group1.web.app/",
+          href: "https://devpost.com/software/pocketdoc-react-native",
         },
-      ],
-    },
-    {
-      title: "UAssist",
-      dates: "2023",
-      location: "Universiti Teknologi PETRONAS",
-      description: "Developed an AI chatbot powered by the Gemini API to be the central information hub for university staff and students.",
-      image:
-        "/utp.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
-      links: [
-
+        {
+          title: "YouTube",
+          icon: <Icons.youtube className="h-4 w-4" />,
+          href: "https://www.youtube.com/watch?v=XwFdn5Rmx68",
+        },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/uassist",
+          href: "https://github.com/dillionverma/pocketdoc-react-native",
         },
       ],
     },
     {
-      title: "ULive",
-      dates: "2023",
-      location: "Universiti Teknologi PETRONAS",
-      description: "Developed a super app that centralizes all university functions—from student profiles and courses to a help center—into a single platform.",
+      title: "SpaceApps Waterloo",
+      dates: "April 28th - 30th, 2017",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed Earthwatch, a web application which allows users in a plane to virtually see important points of interest about the world below them. They can even choose to fly away from their route and then fly back if they choose. Special thanks to CesiumJS for providing open source world and plane models.",
       image:
-        "/utp.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/space-apps.png",
       links: [
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/haqimhaslee/utpinme",
-        },
-        {
-          title: "Figma",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://www.figma.com/proto/6J041Adg39t6FeDyQukwJx/App-Design-Example?node-id=50995-3235&starting-point-node-id=50995%3A3235",
+          href: "https://github.com/dillionverma/earthwatch",
         },
       ],
     },
     {
-      title: "Inter V",
-      dates: "2017",
-      location: "Muar, Johor",
-      description: "Developed an immersive VR learning application for science students, allowing them to safely conduct dangerous experiments in a simulated environment.",
+      title: "MHacks 9",
+      dates: "March 24th - 26th, 2017",
+      location: "Ann Arbor, Michigan",
+      description:
+        "Developed Super Graphic Air Traffic, a VR website made to introduce people to the world of air traffic controlling. This project was built completely using THREE.js as well as a node backend server.",
       image:
-        "/mrsm.webp",
-      //win: "Top 10 Finalist | Honourable Mention",
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/mhacks-9.png",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
       links: [
-
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/threejs-planes",
+        },
       ],
     },
-
-
+    {
+      title: "StartHacks I",
+      dates: "March 4th - 5th, 2017",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
+      win: "1st Place Winner",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
+      links: [
+        {
+          title: "Source (Mobile)",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/mattBlackDesign/recipic-ionic",
+        },
+        {
+          title: "Source (Server)",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/mattBlackDesign/recipic-rails",
+        },
+      ],
+    },
+    {
+      title: "QHacks II",
+      dates: "February 3rd - 5th, 2017",
+      location: "Kingston, Ontario",
+      description:
+        "Developed a mobile game which enables city-wide manhunt with random lobbies",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/qhacks.png",
+      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
+      links: [
+        {
+          title: "Source (Mobile)",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/dillionverma/human-huntr-react-native",
+        },
+        {
+          title: "Source (API)",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/mattBlackDesign/human-huntr-rails",
+        },
+      ],
+    },
+    {
+      title: "Terrible Hacks V",
+      dates: "November 26th, 2016",
+      location: "Waterloo, Ontario",
+      description:
+        "Developed a mock of Windows 11 with interesting notifications and functionality",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/terrible-hacks-v.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/justinmichaud/TerribleHacks2016-Windows11",
+        },
+      ],
+    },
+    {
+      title: "Portal Hackathon",
+      dates: "October 29, 2016",
+      location: "Kingston, Ontario",
+      description:
+        "Developed an internal widget for uploading assignments using Waterloo's portal app",
+      image:
+        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/portal-hackathon.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/UWPortalSDK/crowmark",
+        },
+      ],
+    },
   ],
 } as const;
